@@ -229,3 +229,26 @@ console.log(afterFirst); // [ 'b', 'c', 'd' ]
 // Task 5: Take all four elements of letters into l1, l2, l3, l4 and add ...none at the end; log none. What is it when nothing remains?
 const [ l1, l2, l3, l4, ...none ] = letters;
 console.log(none); // []
+
+// Success Check: nested destructuring with a rename and a default, from memory
+const order = { id: 501, customer: { name: 'Sari', address: { city: 'Bandung' } } };
+
+// Task 1: Write ONE destructuring line (a single const) on order that takes three things:
+//   name from customer, renamed to buyer
+//   city from customer.address, renamed to shipCity
+//   postcode from customer.address (it does not exist), with the default '00000'
+// Then log buyer, shipCity and postcode.
+const { customer: { name: buyer, address: { city: shipCity, postcode = '00000' } } } = order;
+console.log(buyer); // Sari
+console.log(shipCity); // Bandung
+console.log(postcode); // 00000
+
+// Task 2: Log typeof customer and typeof address (after the line in Task 1). Do they exist as variables?
+console.log(typeof customer); // undefined 
+console.log(typeof address); // undefined
+// they are both not exist
+
+// Honest note: written from memory, I did not scroll up or look at any earlier item, and I did not ask for help.
+// I hesitated on whether customer and address become variables. Checked with typeof: both are undefined.
+// Rule I concluded: a key written as x: { or x: [ is only a path into the value, so no variable is created.
+// Every other name in the pattern becomes a variable, and with a rename (x: y) the variable is y, not x.
