@@ -117,3 +117,11 @@ console.log(seen);
 // Task 6: log typeof seen.size and seen.length
 console.log(typeof seen.size); // number
 console.log(typeof seen.length); // undefined
+
+// Success Check: Did you reach for the chain first, or did you have to stop yourself writing a loop?
+// Honest answer: I used chains on all 3 problems, but only because the task told me to. I felt no urge to write a loop,
+// so today showed that I can follow the instruction, not yet that chains are my default.
+// Problem 3 I wrote first and planned after, because the plan was easier to explain once I understood the flow.
+// My rule of thumb: simple transformations go in a chain, long multi-step logic with nested operations goes in a loop.
+// Not tested yet: what I write first when nothing tells me which style to use
+// (under time pressure I said I would pick a for loop with a temp variable).
