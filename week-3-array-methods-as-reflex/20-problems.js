@@ -152,3 +152,6 @@ console.log(twoSumAgain([2, 7, 11, 15], 9)); // expected: [0, 1]
 console.log(twoSumAgain([3, 2, 4], 6)); // expected: [1, 2]
 console.log(twoSumAgain([3, 3], 6)); // expected: [0, 1]
 console.log(twoSumAgain([-1, -2, -3, -4, -5], -8)); // expected: [2, 4]
+
+// Item 7: Success Check
+// What changed compared to 3 August: When I get stuck, I now ask for the pattern or a hint, then piece the rest together myself from it, instead of stopping.
