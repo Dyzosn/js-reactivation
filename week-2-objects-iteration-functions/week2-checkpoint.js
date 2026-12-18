@@ -16,9 +16,9 @@ console.log(product['stockDetail']['quantity']); // 7
 // 3. Add a new property (discount), then update the price, then delete the discount property
 product.discount = 0.1; // 10% discount
 product.price = 69;
-console.log(product); // { name: 'unaffordable banana', price: 69, stockDetail: { quantity: 7, 'Sydney }, discount: 0.1 }
+console.log(product); // { name: 'unaffordable banana', price: 69, stockDetail: { quantity: 7, location: 'Sydney' }, discount: 0.1 }
 delete product.discount;
-console.log(product); // { name: 'unaffordable banana', price: 69, stockDetail: { quantity: 7, 'Sydney } } 
+console.log(product); // { name: 'unaffordable banana', price: 69, stockDetail: { quantity: 7, location: 'Sydney' } }
 // 4. Loop over the top-level object using Object.entries with destructuring,
 //    printing each key and value
 for (const [key, value] of Object.entries(product)) {
@@ -26,7 +26,7 @@ for (const [key, value] of Object.entries(product)) {
 }
 // key: name, value: unaffordable banana
 // key: price, value: 69
-// key: stockDetail, value: { quantity: 7, location: 'Sydney }
+// key: stockDetail, value: [object Object]
 
 // 5. Build a frequency counter object: count how many times each letter appears
 //    in a word of your choosing

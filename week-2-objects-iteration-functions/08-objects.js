@@ -64,4 +64,4 @@ company.manager = {
 };
 console.log(company.manager.contact.email); // manager@email.com
 console.log(company['manager']['contact']['email']); // manager@email.com
-console.log(company); // { name: 'Acme', address: { city: 'Sydney', location: { lat: -33.87, lngL 151.21 } }, manager: { contact: { email: 'manager@email.com' } } }
+console.log(company); // { name: 'Acme', address: { city: 'Sydney', location: { lat: -33.87, lng: 151.21 } }, manager: { contact: { email: 'manager@email.com' } } }

@@ -187,11 +187,9 @@ console.log([7].reduce((acc, n) => {
 }));
 
 // Comparison:
-// one sentence: Normally I suggest that initial value always initiated to prevent 
-// any mismatch of data type or anything that triggers an error. For example, the 
-// array are consist of some objects, and the reduce processes it for produce a
-// number value, you cant just compare an object of the first element if the case
-// is without an initial value with a number, this can occuring a data type mismatch.
+// one sentence: Always give an initial value. Without one, acc starts as the first element,
+// so when the elements are objects and the result should be a number, acc is an object and
+// acc + item.price produces a string like "[object Object]2030" instead of a sum.
 // Also, an empty array without an initial value throws a TypeError, so the initial value is the safe default.
 
 // Empty array

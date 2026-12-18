@@ -23,7 +23,7 @@ for (const [key, value] of Object.entries(order)) {
 // id: 21
 // accountId: a21
 // address: Sydney
-// Items: { i123: 2, i232: 3, i332: 1 }, actual: [object Object]
+// items: [object Object]  (a template literal turns an object into this text)
 
 const cars = [ 'toyota', 'subaru', 'bmw', 'tesla', 'suzuki', 'ferrari', 'toyota', 'bmw', 'bmw', 'subaru', 'tesla', 'toyota' ];
 const carCounts = {};

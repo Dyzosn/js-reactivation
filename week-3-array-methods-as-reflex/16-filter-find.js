@@ -129,5 +129,6 @@ const scoresResult = scores.filter((e) => e >= 60).map((e) => `${e} - Pass`);
 console.log(scoresResult); // [ '78 - Pass', '92 - Pass', '88 - Pass', '100 - Pass' ]
 
 // Comment:
-// Always use the procedural processing method: filter first then operates it using map from the filter result.
-// Because if inverted, maybe some of elements are missing after got mapped and causing an undefined.
+// Order depends on what each step needs. Filter first here because the condition works on the original numbers
+// (after map the scores are strings, so e >= 60 would no longer compare numbers), and it gives map fewer elements.
+// map never drops elements and never creates undefined by itself, unless its callback forgets to return.

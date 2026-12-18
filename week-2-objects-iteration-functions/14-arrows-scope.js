@@ -197,8 +197,8 @@ const user2 = {
         // this arrow function does not look at how it gets called at all.
         // it looks at where it was WRITTEN, which is right here, at the
         // top level of the file, sitting inside an object literal.
-        // "this" at the top level of a normal Node file is not user2,
-        // it is an empty/undefined-ish default.
+        // "this" at the top level of a normal Node file is module.exports (an empty object {}),
+        // not user2, so this.name is undefined.
         console.log(this.name)
     }
 }
@@ -224,7 +224,7 @@ const user3 = {
             // by itself, with no dot, no "something.thisFunction()" pattern.
             // Rule for regular function: this = whatever is before the dot
             // at ITS OWN call site. There is no dot at all here.
-            // So this falls back to the default (not user3).
+            // So this is not user3. In Node, inside a regular setTimeout callback, this is the Timeout object.
             console.log(this.name)
         }, 100)
     }

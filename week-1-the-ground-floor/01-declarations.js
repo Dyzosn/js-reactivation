@@ -1,4 +1,4 @@
-// x1 = 3; // It would be an error because x1 is not declared yet
+// x1 = 3; // In strict mode this is a ReferenceError (x1 is not declared). In a plain Node file it silently creates a global variable.
 // let x1; // It would be fine
 // // const x2; // It would be an error because const variables must be initialized at the time of declaration
 // var x3; // It would be fine

@@ -7,7 +7,7 @@ if (age >= 90) {
 } else if (age >= 45 && age <= 55) {
     console.log(`${age} year(s) is between 45 and 55 years old (inclusive)`);
 } else {
-    console.log(`${age} year(s) is either less than 45 or more than 90 years old`);
+    console.log(`${age} year(s) is either less than 45 or between 56 and 59 years old`);
 }
 // 50 year(s) old is between 45 and 55 years old (inclusive)
 

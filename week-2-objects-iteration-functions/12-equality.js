@@ -9,7 +9,7 @@ console.log(NaN === NaN); // false, NaN is never equal to anything including its
 console.log('' == 0); // true, the string got converted into number 0, and they are being the same data type and number
 console.log('' === 0); // false, their data type are different
 console.log([] == false); // true, both got converted into number 0, and they are being the same data type and number
-console.log([] == ''); // true, both got converted into number 0, and they are being the same data type and number
+console.log([] == ''); // true, [] becomes the string '' first, then '' == '' compares two strings
 console.log(null == 0); // false, null in loose equality only ever matches undefined or itself, it never gets converted into a number like false does
 console.log(undefined == null); // true, hardcoded from the JS itself
 console.log('0' == false); // true, false becomes number 0 first, then the string '0' becomes number 0 too, so the comparison is 0 == 0, truthiness has no role in this at all
